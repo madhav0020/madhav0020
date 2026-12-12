@@ -30,8 +30,6 @@ Tools & Platforms
   <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma,canva" alt="Git, GitHub, VS Code, Postman, Figma, and Canva" />
 </p>📊 GitHub Stats
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=madhav0020&show_icons=true&theme=tokyonight&hide_border=true" alt="Madhav's GitHub statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=madhav0020&layout=compact&theme=tokyonight&hide_border=true" alt="Madhav's most-used languages" />
 </p>🤝 Let's Connect
 - GitHub: @madhav0020
 <p align="center">
